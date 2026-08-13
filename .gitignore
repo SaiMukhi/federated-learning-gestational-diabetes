@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Generated preprocessing files
+data/processed/
+
+# Generated experiment outputs
+results/*.png
+results/*.json
+results/*.csv
+results/*.npz
+
+# Local copy of downloaded research data (do not commit by default)
+data/visceral_fat.csv

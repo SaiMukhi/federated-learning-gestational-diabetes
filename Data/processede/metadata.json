@@ -1,0 +1,63 @@
+{
+  "feature_columns": [
+    "age",
+    "ethnicity",
+    "previous_diabetes",
+    "mean_diastolic_bp",
+    "mean_systolic_bp",
+    "visceral_fat",
+    "gestational_age_at_assessment",
+    "pregnancies",
+    "first_fasting_glucose",
+    "pregestational_bmi"
+  ],
+  "target_column": "gdm",
+  "num_clients": 3,
+  "random_state": 42,
+  "test_size": 0.2,
+  "train_rows": 106,
+  "test_rows": 27,
+  "train_class_counts": {
+    "0": 92,
+    "1": 14
+  },
+  "test_class_counts": {
+    "0": 23,
+    "1": 4
+  },
+  "training_medians_before_scaling": {
+    "age": 25.0,
+    "ethnicity": 0.0,
+    "previous_diabetes": 0.0,
+    "mean_diastolic_bp": 70.0,
+    "mean_systolic_bp": 114.0,
+    "visceral_fat": 42.25,
+    "gestational_age_at_assessment": 16.2,
+    "pregnancies": 2.0,
+    "first_fasting_glucose": 79.0,
+    "pregestational_bmi": 26.2
+  },
+  "clients": {
+    "0": {
+      "rows": 36,
+      "class_counts": {
+        "0.0": 31,
+        "1.0": 5
+      }
+    },
+    "1": {
+      "rows": 36,
+      "class_counts": {
+        "0.0": 31,
+        "1.0": 5
+      }
+    },
+    "2": {
+      "rows": 34,
+      "class_counts": {
+        "0.0": 30,
+        "1.0": 4
+      }
+    }
+  }
+}
